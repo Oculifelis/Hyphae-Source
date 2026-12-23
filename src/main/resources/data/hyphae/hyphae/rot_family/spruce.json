@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:spruce_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:cobalt_crust",
+        "hyphae:silver_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:red_belted_conk",
+        "hyphae:artist_conk"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:honey_cap",
+        "hyphae:sulphur_tuft"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:indigo_milk_cap",
+    "hyphae:bleeding_tooth"
+  ],
+  "enrich": "minecraft:podzol"
+}

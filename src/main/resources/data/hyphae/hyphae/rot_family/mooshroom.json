@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/mooshroom",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:silver_crust",
+        "hyphae:moss_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:sulphur_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:mooshroom_cap",
+        "hyphae:button_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:golden_chanterelle",
+    "hyphae:jack_o_lantern"
+  ],
+  "enrich": "minecraft:mycelium"
+}

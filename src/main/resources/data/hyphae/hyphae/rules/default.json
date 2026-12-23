@@ -1,0 +1,12 @@
+{
+  "reach": 8,
+  "colonisers": 4,
+  "every": 100,
+  "budget": 32,
+  "per_chunk": 16,
+  "fusion_ticks": 2400,
+  "max_speed": 2.0,
+  "rare_chance": 0.05,
+  "rare_chance_max": 0.25,
+  "fusions_per_stage": 1
+}

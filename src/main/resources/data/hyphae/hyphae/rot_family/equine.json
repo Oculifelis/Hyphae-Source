@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/equine",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:dust_crust",
+        "hyphae:silver_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:dryads_saddle",
+        "hyphae:hide_bracket"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:horsehair_parachute",
+        "hyphae:dung_roundhead"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:lions_mane",
+    "hyphae:golden_chanterelle"
+  ],
+  "enrich": "minecraft:mycelium"
+}

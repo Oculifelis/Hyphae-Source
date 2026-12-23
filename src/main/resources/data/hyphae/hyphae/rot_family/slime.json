@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/slime",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:jelly_crust",
+        "hyphae:moss_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:jungle_shelf",
+        "hyphae:turkey_tail"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:slime_cap",
+        "hyphae:deathcap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:jade_tooth",
+    "hyphae:pearl_oyster"
+  ],
+  "enrich": "minecraft:mycelium"
+}

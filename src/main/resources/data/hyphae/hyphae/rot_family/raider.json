@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/raider",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:white_rot",
+        "hyphae:ink_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:grave_bracket"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:witch_hat",
+        "hyphae:deathcap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:amethyst_deceiver",
+    "hyphae:foxfire_crust"
+  ],
+  "enrich": "minecraft:mycelium"
+}

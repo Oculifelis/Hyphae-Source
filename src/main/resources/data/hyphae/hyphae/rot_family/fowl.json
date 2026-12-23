@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/fowl",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:white_rot",
+        "hyphae:orange_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:feather_bracket",
+        "hyphae:birch_polypore"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:shaggy_mane",
+        "hyphae:velvet_shank"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:veiled_lady",
+    "hyphae:sky_crust"
+  ],
+  "enrich": "minecraft:mycelium"
+}

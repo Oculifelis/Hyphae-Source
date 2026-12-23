@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/aquatic",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:salt_crust",
+        "hyphae:jelly_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:scale_bracket",
+        "hyphae:tidal_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:brine_cap",
+        "hyphae:oyster"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:pearl_oyster",
+    "hyphae:indigo_milk_cap"
+  ],
+  "enrich": "minecraft:mycelium"
+}

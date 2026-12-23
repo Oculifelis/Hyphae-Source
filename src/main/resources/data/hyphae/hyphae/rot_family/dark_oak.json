@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:dark_oak_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:ink_crust",
+        "hyphae:violet_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:hoof_fungus",
+        "hyphae:turkey_tail"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:dark_bonnet",
+        "hyphae:blewit"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:amethyst_deceiver",
+    "hyphae:lions_mane"
+  ],
+  "enrich": "minecraft:podzol"
+}

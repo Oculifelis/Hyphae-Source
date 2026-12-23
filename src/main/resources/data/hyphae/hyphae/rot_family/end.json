@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/end",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:chorus_crust",
+        "hyphae:violet_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:ender_bracket",
+        "hyphae:pale_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:chorus_cap",
+        "hyphae:ghost_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:void_morel",
+    "hyphae:starlight_cap"
+  ],
+  "enrich": "minecraft:mycelium"
+}

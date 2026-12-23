@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/bone",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:bone_crust",
+        "hyphae:grave_mould"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:ossuary_bracket",
+        "hyphae:feather_bracket"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:skull_puffball",
+        "hyphae:shaggy_mane"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:marrow_cup",
+    "hyphae:ghost_fungus"
+  ],
+  "enrich": "minecraft:mycelium"
+}

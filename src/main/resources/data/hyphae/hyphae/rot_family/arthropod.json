@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/arthropod",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:dust_crust",
+        "hyphae:orange_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:chitin_bracket",
+        "hyphae:hoof_fungus"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:spindle_shank",
+        "hyphae:honey_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:cordyceps",
+    "hyphae:golden_chanterelle"
+  ],
+  "enrich": "minecraft:mycelium"
+}

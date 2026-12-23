@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:bamboo_blocks",
+  "stages": [
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:bamboo_crust",
+        "hyphae:jelly_crust"
+      ]
+    },
+    {
+      "ticks": 7200,
+      "fungi": [
+        "hyphae:bamboo_fan",
+        "hyphae:jungle_shelf"
+      ]
+    },
+    {
+      "ticks": 9600,
+      "fungi": [
+        "hyphae:bamboo_parasol",
+        "hyphae:deathcap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:veiled_lady",
+    "hyphae:fairy_bonnet"
+  ],
+  "enrich": "minecraft:podzol"
+}

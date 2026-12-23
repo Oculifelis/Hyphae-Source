@@ -1,0 +1,31 @@
+{
+  "fallback": true,
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:grave_mould",
+        "hyphae:white_rot"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:turkey_tail"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:ink_cap",
+        "hyphae:field_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:lions_mane",
+    "hyphae:ghost_fungus"
+  ],
+  "enrich": "minecraft:mycelium"
+}

@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/wildlife",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:moss_crust",
+        "hyphae:silver_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:turkey_tail"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:deer_shield",
+        "hyphae:blewit"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:jade_tooth",
+    "hyphae:amethyst_deceiver"
+  ],
+  "enrich": "minecraft:mycelium"
+}

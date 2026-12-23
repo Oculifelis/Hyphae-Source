@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "minecraft:squid",
+      "required": false
+    },
+    {
+      "id": "minecraft:glow_squid",
+      "required": false
+    }
+  ]
+}

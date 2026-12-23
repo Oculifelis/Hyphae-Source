@@ -1,0 +1,81 @@
+// Hyphae for NeoForge 26.x, an addon for Complicated Trees.
+// One Minecraft target per invocation: -PmcTarget=26.1.2 (default) or -PmcTarget=26.2.
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+def mcTarget = providers.gradleProperty('mcTarget').getOrElse('26.1.2')
+if (!(mcTarget in ['26.1.2', '26.2'])) throw new GradleException("Unsupported target: ${mcTarget}")
+def neoVersion = mcTarget == '26.1.2' ? '26.1.2.122' : '26.2.0.93'
+def neoMinVersion = mcTarget == '26.1.2' ? '26.1.2.71' : '26.2.0.57'
+def jeiVersion = mcTarget == '26.1.2' ? '29.47.0.111' : '30.42.0.237'
+
+// Complicated Trees and Complicated Bees jars for the same Minecraft target sit in libs/<minecraft>/ (not committed).
+def libsDir = file("libs/${mcTarget}")
+def oneJar = { String pattern, String what ->
+    def found = (libsDir.listFiles() ?: []).findAll { it.name ==~ pattern }
+    if (found.size() != 1) throw new GradleException("Expected exactly one ${what} jar in libs/${mcTarget}/ (found ${found.size()}).")
+    found[0]
+}
+def treesJar = oneJar(/complicated-trees-neoforge-.*\.jar/, 'Complicated Trees')
+def cbJar = oneJar(/complicated_bees-neoforge-.*\.jar/, 'Complicated Bees')
+def jadeJar = (libsDir.listFiles() ?: []).find { it.name ==~ /Jade-.*\.jar/ }
+if (jadeJar == null) sourceSets.main.java.exclude '**/compat/jade/**'
+
+version = "${file('VERSION').text.trim()}+${mcTarget}"
+group = 'dev.oculifelis.hyphae'
+base.archivesName = 'hyphae-neoforge'
+layout.buildDirectory = file("build/${mcTarget}")
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+repositories {
+    maven { url = 'https://maven.blamejared.com/' }
+}
+
+configurations { runtimeClasspath.extendsFrom localRuntime }
+
+neoForge {
+    version = neoVersion
+    runs {
+        client { client(); gameDirectory = file('run/client') }
+        server { server(); programArgument '--nogui'; gameDirectory = file("run/${mcTarget}/server") }
+        gameTestServer { type = 'gameTestServer'; gameDirectory = file("run/${mcTarget}/gametest"); systemProperty 'neoforge.enabledGameTestNamespaces', 'hyphae' }
+        configureEach { jvmArgument '-Xmx2G'; jvmArgument '-XX:ActiveProcessorCount=4'; logLevel = org.slf4j.event.Level.INFO }
+    }
+    mods {
+        hyphae { sourceSet(sourceSets.main) }
+    }
+}
+
+dependencies {
+    implementation files(treesJar)
+    implementation files(cbJar)
+    if (jadeJar != null) compileOnly files(jadeJar)
+    compileOnly "mezz.jei:jei-${mcTarget}-common-api:${jeiVersion}"
+    compileOnly "mezz.jei:jei-${mcTarget}-neoforge-api:${jeiVersion}"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '500', '-Xlint:-removal']
+}
+
+tasks.named('processResources') {
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand mod_version: project.version, minecraft_version: mcTarget, neo_min_version: neoMinVersion
+    }
+}
+
+tasks.named('jar') {
+    from('LICENSE.txt')
+    // GameTests and their structure run from the dev classpath only; players never load them
+    exclude 'dev/oculifelis/hyphae/test/**', 'data/hyphae/structure/**'
+}
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("hyphae-${mcTarget}-${releaseVersion}.jar")
+}

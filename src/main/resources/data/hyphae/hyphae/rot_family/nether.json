@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/nether",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:ember_crust",
+        "hyphae:bleeding_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:cinder_bracket",
+        "hyphae:crimson_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:crimson_cap",
+        "hyphae:warped_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:ember_morel",
+    "hyphae:blood_bracket"
+  ],
+  "enrich": "minecraft:mycelium"
+}

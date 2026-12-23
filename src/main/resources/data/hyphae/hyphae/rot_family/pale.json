@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/pale",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:resin_crust",
+        "hyphae:silver_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:heartwood_bracket",
+        "hyphae:pale_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:resin_cap",
+        "hyphae:ghost_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:ghost_fungus",
+    "hyphae:bitter_oyster"
+  ],
+  "enrich": "minecraft:mycelium"
+}

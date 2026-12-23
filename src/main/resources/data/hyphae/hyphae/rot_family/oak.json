@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:oak_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:silver_crust",
+        "hyphae:white_rot"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:turkey_tail",
+        "hyphae:sulphur_shelf"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:oyster",
+        "hyphae:deer_shield"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:lions_mane",
+    "hyphae:golden_chanterelle"
+  ],
+  "enrich": "minecraft:podzol"
+}

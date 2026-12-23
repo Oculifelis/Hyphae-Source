@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/deep",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:sculk_crust",
+        "hyphae:ink_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:echo_bracket",
+        "hyphae:ender_bracket"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:sculk_cap",
+        "hyphae:ghost_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:echo_morel",
+    "hyphae:starlight_cap"
+  ],
+  "enrich": "minecraft:mycelium"
+}

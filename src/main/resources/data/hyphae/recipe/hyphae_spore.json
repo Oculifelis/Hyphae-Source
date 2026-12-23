@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:bone_meal", "minecraft:brown_mushroom", "minecraft:red_mushroom"],
+  "result": {"id": "hyphae:hyphae_spore", "count": 2}
+}

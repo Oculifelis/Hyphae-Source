@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:crimson_stems",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:ember_crust",
+        "hyphae:bleeding_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:crimson_shelf",
+        "hyphae:cinder_bracket"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:crimson_cap",
+        "hyphae:fly_agaric"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:ember_morel",
+    "hyphae:blood_bracket"
+  ],
+  "enrich": "minecraft:podzol"
+}

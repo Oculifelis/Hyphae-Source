@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:cherry_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:coral_crust",
+        "hyphae:white_rot"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:blushing_bracket",
+        "hyphae:turkey_tail"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:sakura_cap",
+        "hyphae:velvet_shank"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:veiled_lady",
+    "hyphae:sky_crust"
+  ],
+  "enrich": "minecraft:podzol"
+}

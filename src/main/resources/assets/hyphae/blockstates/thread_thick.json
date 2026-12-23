@@ -1,0 +1,156 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false",
+        "northeast": "false",
+        "southeast": "false",
+        "southwest": "false",
+        "northwest": "false"
+      },
+      "apply": {
+        "model": "hyphae:block/thread_thick_dot"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_n_0"
+        },
+        {
+          "model": "hyphae:block/thread_thick_n_1"
+        },
+        {
+          "model": "hyphae:block/thread_thick_n_2"
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_e_0"
+        },
+        {
+          "model": "hyphae:block/thread_thick_e_1"
+        },
+        {
+          "model": "hyphae:block/thread_thick_e_2"
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_s_0"
+        },
+        {
+          "model": "hyphae:block/thread_thick_s_1"
+        },
+        {
+          "model": "hyphae:block/thread_thick_s_2"
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_w_0"
+        },
+        {
+          "model": "hyphae:block/thread_thick_w_1"
+        },
+        {
+          "model": "hyphae:block/thread_thick_w_2"
+        }
+      ]
+    },
+    {
+      "when": {
+        "northeast": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_ne_0"
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_1"
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_2"
+        }
+      ]
+    },
+    {
+      "when": {
+        "southeast": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_ne_0",
+          "y": 90
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_1",
+          "y": 90
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_2",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "southwest": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_ne_0",
+          "y": 180
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_1",
+          "y": 180
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_2",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "northwest": "true"
+      },
+      "apply": [
+        {
+          "model": "hyphae:block/thread_thick_ne_0",
+          "y": 270
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_1",
+          "y": 270
+        },
+        {
+          "model": "hyphae:block/thread_thick_ne_2",
+          "y": 270
+        }
+      ]
+    }
+  ]
+}

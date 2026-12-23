@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:pale_oak_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:silver_crust",
+        "hyphae:ink_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:pale_shelf",
+        "hyphae:ash_shelf"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:ghost_cap",
+        "hyphae:ink_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:ghost_fungus",
+    "hyphae:moon_bracket"
+  ],
+  "enrich": "minecraft:podzol"
+}

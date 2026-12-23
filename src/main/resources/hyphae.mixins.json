@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "dev.oculifelis.hyphae.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TreeWorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/abyssal",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:abyss_crust",
+        "hyphae:ink_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:ink_shelf",
+        "hyphae:tidal_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:ink_cap",
+        "hyphae:brine_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:glow_ink_cap",
+    "hyphae:pearl_oyster"
+  ],
+  "enrich": "minecraft:mycelium"
+}

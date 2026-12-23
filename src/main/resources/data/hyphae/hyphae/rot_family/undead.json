@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/undead",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:grave_mould",
+        "hyphae:bone_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:grave_bracket",
+        "hyphae:ash_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:ink_cap",
+        "hyphae:ghost_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:ghost_fungus",
+    "hyphae:void_morel"
+  ],
+  "enrich": "minecraft:mycelium"
+}

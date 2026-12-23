@@ -1,0 +1,842 @@
+{
+ "variants": {
+  "face=up,glow=false,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust"
+  },
+  "face=north,glow=false,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust",
+   "x": 90
+  },
+  "face=east,glow=false,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust",
+   "x": 90,
+   "y": 90
+  },
+  "face=south,glow=false,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust",
+   "x": 90,
+   "y": 180
+  },
+  "face=west,glow=false,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust",
+   "x": 90,
+   "y": 270
+  },
+  "face=down,glow=false,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_low"
+  },
+  "face=up,glow=true,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_glow"
+  },
+  "face=north,glow=true,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_glow",
+   "x": 90
+  },
+  "face=east,glow=true,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_glow",
+   "x": 90,
+   "y": 90
+  },
+  "face=south,glow=true,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_glow",
+   "x": 90,
+   "y": 180
+  },
+  "face=west,glow=true,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_glow",
+   "x": 90,
+   "y": 270
+  },
+  "face=down,glow=true,shape=smooth_crust": {
+   "model": "hyphae:block/fungus/smooth_crust_low_glow"
+  },
+  "face=up,glow=false,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust"
+  },
+  "face=north,glow=false,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust",
+   "x": 90
+  },
+  "face=east,glow=false,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust",
+   "x": 90,
+   "y": 90
+  },
+  "face=south,glow=false,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust",
+   "x": 90,
+   "y": 180
+  },
+  "face=west,glow=false,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust",
+   "x": 90,
+   "y": 270
+  },
+  "face=down,glow=false,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_low"
+  },
+  "face=up,glow=true,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_glow"
+  },
+  "face=north,glow=true,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_glow",
+   "x": 90
+  },
+  "face=east,glow=true,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_glow",
+   "x": 90,
+   "y": 90
+  },
+  "face=south,glow=true,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_glow",
+   "x": 90,
+   "y": 180
+  },
+  "face=west,glow=true,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_glow",
+   "x": 90,
+   "y": 270
+  },
+  "face=down,glow=true,shape=beaded_crust": {
+   "model": "hyphae:block/fungus/beaded_crust_low_glow"
+  },
+  "face=up,glow=false,shape=cup": {
+   "model": "hyphae:block/fungus/cup"
+  },
+  "face=north,glow=false,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall"
+  },
+  "face=east,glow=false,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=cup": {
+   "model": "hyphae:block/fungus/cup_low"
+  },
+  "face=up,glow=true,shape=cup": {
+   "model": "hyphae:block/fungus/cup_glow"
+  },
+  "face=north,glow=true,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall_glow"
+  },
+  "face=east,glow=true,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=cup": {
+   "model": "hyphae:block/fungus/cup_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=cup": {
+   "model": "hyphae:block/fungus/cup_low_glow"
+  },
+  "face=up,glow=false,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf",
+   "x": 270
+  },
+  "face=north,glow=false,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf"
+  },
+  "face=east,glow=false,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf",
+   "y": 90
+  },
+  "face=south,glow=false,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf",
+   "y": 180
+  },
+  "face=west,glow=false,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf",
+   "y": 270
+  },
+  "face=down,glow=false,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_low",
+   "x": 270
+  },
+  "face=up,glow=true,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_glow",
+   "x": 270
+  },
+  "face=north,glow=true,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_glow"
+  },
+  "face=east,glow=true,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=ringed_shelf": {
+   "model": "hyphae:block/fungus/ringed_shelf_low_glow",
+   "x": 270
+  },
+  "face=up,glow=false,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk",
+   "x": 270
+  },
+  "face=north,glow=false,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk"
+  },
+  "face=east,glow=false,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk",
+   "y": 90
+  },
+  "face=south,glow=false,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk",
+   "y": 180
+  },
+  "face=west,glow=false,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk",
+   "y": 270
+  },
+  "face=down,glow=false,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_low",
+   "x": 270
+  },
+  "face=up,glow=true,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_glow",
+   "x": 270
+  },
+  "face=north,glow=true,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_glow"
+  },
+  "face=east,glow=true,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=hoof_conk": {
+   "model": "hyphae:block/fungus/hoof_conk_low_glow",
+   "x": 270
+  },
+  "face=up,glow=false,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette",
+   "x": 270
+  },
+  "face=north,glow=false,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette"
+  },
+  "face=east,glow=false,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette",
+   "y": 90
+  },
+  "face=south,glow=false,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette",
+   "y": 180
+  },
+  "face=west,glow=false,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette",
+   "y": 270
+  },
+  "face=down,glow=false,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_low",
+   "x": 270
+  },
+  "face=up,glow=true,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_glow",
+   "x": 270
+  },
+  "face=north,glow=true,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_glow"
+  },
+  "face=east,glow=true,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=rosette": {
+   "model": "hyphae:block/fungus/rosette_low_glow",
+   "x": 270
+  },
+  "face=up,glow=false,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan",
+   "x": 270
+  },
+  "face=north,glow=false,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan"
+  },
+  "face=east,glow=false,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan",
+   "y": 90
+  },
+  "face=south,glow=false,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan",
+   "y": 180
+  },
+  "face=west,glow=false,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan",
+   "y": 270
+  },
+  "face=down,glow=false,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_low",
+   "x": 270
+  },
+  "face=up,glow=true,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_glow",
+   "x": 270
+  },
+  "face=north,glow=true,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_glow"
+  },
+  "face=east,glow=true,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=lacquer_fan": {
+   "model": "hyphae:block/fungus/lacquer_fan_low_glow",
+   "x": 270
+  },
+  "face=up,glow=false,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan",
+   "x": 270
+  },
+  "face=north,glow=false,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan"
+  },
+  "face=east,glow=false,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan",
+   "y": 90
+  },
+  "face=south,glow=false,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan",
+   "y": 180
+  },
+  "face=west,glow=false,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan",
+   "y": 270
+  },
+  "face=down,glow=false,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_low",
+   "x": 270
+  },
+  "face=up,glow=true,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_glow",
+   "x": 270
+  },
+  "face=north,glow=true,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_glow"
+  },
+  "face=east,glow=true,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=oyster_fan": {
+   "model": "hyphae:block/fungus/oyster_fan_low_glow",
+   "x": 270
+  },
+  "face=up,glow=false,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth",
+   "x": 270
+  },
+  "face=north,glow=false,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth"
+  },
+  "face=east,glow=false,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth",
+   "y": 90
+  },
+  "face=south,glow=false,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth",
+   "y": 180
+  },
+  "face=west,glow=false,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth",
+   "y": 270
+  },
+  "face=down,glow=false,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_low",
+   "x": 270
+  },
+  "face=up,glow=true,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_glow",
+   "x": 270
+  },
+  "face=north,glow=true,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_glow"
+  },
+  "face=east,glow=true,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=tooth": {
+   "model": "hyphae:block/fungus/tooth_low_glow",
+   "x": 270
+  },
+  "face=up,glow=false,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap"
+  },
+  "face=north,glow=false,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall"
+  },
+  "face=east,glow=false,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_low"
+  },
+  "face=up,glow=true,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_glow"
+  },
+  "face=north,glow=true,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall_glow"
+  },
+  "face=east,glow=true,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=domed_cap": {
+   "model": "hyphae:block/fungus/domed_cap_low_glow"
+  },
+  "face=up,glow=false,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap"
+  },
+  "face=north,glow=false,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall"
+  },
+  "face=east,glow=false,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_low"
+  },
+  "face=up,glow=true,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_glow"
+  },
+  "face=north,glow=true,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall_glow"
+  },
+  "face=east,glow=true,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=spotted_cap": {
+   "model": "hyphae:block/fungus/spotted_cap_low_glow"
+  },
+  "face=up,glow=false,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol"
+  },
+  "face=north,glow=false,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall"
+  },
+  "face=east,glow=false,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_low"
+  },
+  "face=up,glow=true,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_glow"
+  },
+  "face=north,glow=true,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall_glow"
+  },
+  "face=east,glow=true,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=parasol": {
+   "model": "hyphae:block/fungus/parasol_low_glow"
+  },
+  "face=up,glow=false,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap"
+  },
+  "face=north,glow=false,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall"
+  },
+  "face=east,glow=false,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_low"
+  },
+  "face=up,glow=true,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_glow"
+  },
+  "face=north,glow=true,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall_glow"
+  },
+  "face=east,glow=true,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=ink_cap": {
+   "model": "hyphae:block/fungus/ink_cap_low_glow"
+  },
+  "face=up,glow=false,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft"
+  },
+  "face=north,glow=false,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall"
+  },
+  "face=east,glow=false,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_low"
+  },
+  "face=up,glow=true,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_glow"
+  },
+  "face=north,glow=true,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall_glow"
+  },
+  "face=east,glow=true,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=tuft": {
+   "model": "hyphae:block/fungus/tuft_low_glow"
+  },
+  "face=up,glow=false,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball"
+  },
+  "face=north,glow=false,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall"
+  },
+  "face=east,glow=false,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_low"
+  },
+  "face=up,glow=true,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_glow"
+  },
+  "face=north,glow=true,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall_glow"
+  },
+  "face=east,glow=true,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=puffball": {
+   "model": "hyphae:block/fungus/puffball_low_glow"
+  },
+  "face=up,glow=false,shape=morel": {
+   "model": "hyphae:block/fungus/morel"
+  },
+  "face=north,glow=false,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall"
+  },
+  "face=east,glow=false,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=morel": {
+   "model": "hyphae:block/fungus/morel_low"
+  },
+  "face=up,glow=true,shape=morel": {
+   "model": "hyphae:block/fungus/morel_glow"
+  },
+  "face=north,glow=true,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall_glow"
+  },
+  "face=east,glow=true,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=morel": {
+   "model": "hyphae:block/fungus/morel_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=morel": {
+   "model": "hyphae:block/fungus/morel_low_glow"
+  },
+  "face=up,glow=false,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel"
+  },
+  "face=north,glow=false,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall"
+  },
+  "face=east,glow=false,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_low"
+  },
+  "face=up,glow=true,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_glow"
+  },
+  "face=north,glow=true,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall_glow"
+  },
+  "face=east,glow=true,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=funnel": {
+   "model": "hyphae:block/fungus/funnel_low_glow"
+  },
+  "face=up,glow=false,shape=club": {
+   "model": "hyphae:block/fungus/club"
+  },
+  "face=north,glow=false,shape=club": {
+   "model": "hyphae:block/fungus/club_wall"
+  },
+  "face=east,glow=false,shape=club": {
+   "model": "hyphae:block/fungus/club_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=club": {
+   "model": "hyphae:block/fungus/club_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=club": {
+   "model": "hyphae:block/fungus/club_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=club": {
+   "model": "hyphae:block/fungus/club_low"
+  },
+  "face=up,glow=true,shape=club": {
+   "model": "hyphae:block/fungus/club_glow"
+  },
+  "face=north,glow=true,shape=club": {
+   "model": "hyphae:block/fungus/club_wall_glow"
+  },
+  "face=east,glow=true,shape=club": {
+   "model": "hyphae:block/fungus/club_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=club": {
+   "model": "hyphae:block/fungus/club_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=club": {
+   "model": "hyphae:block/fungus/club_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=club": {
+   "model": "hyphae:block/fungus/club_low_glow"
+  },
+  "face=up,glow=false,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady"
+  },
+  "face=north,glow=false,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall"
+  },
+  "face=east,glow=false,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall",
+   "y": 90
+  },
+  "face=south,glow=false,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall",
+   "y": 180
+  },
+  "face=west,glow=false,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall",
+   "y": 270
+  },
+  "face=down,glow=false,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_low"
+  },
+  "face=up,glow=true,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_glow"
+  },
+  "face=north,glow=true,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall_glow"
+  },
+  "face=east,glow=true,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall_glow",
+   "y": 90
+  },
+  "face=south,glow=true,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall_glow",
+   "y": 180
+  },
+  "face=west,glow=true,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_wall_glow",
+   "y": 270
+  },
+  "face=down,glow=true,shape=veiled_lady": {
+   "model": "hyphae:block/fungus/veiled_lady_low_glow"
+  }
+ }
+}

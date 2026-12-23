@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/folk",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:white_rot",
+        "hyphae:dust_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:turkey_tail"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:field_cap",
+        "hyphae:parasol"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:veiled_lady",
+    "hyphae:lions_mane"
+  ],
+  "enrich": "minecraft:mycelium"
+}

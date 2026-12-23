@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:birch_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:white_rot",
+        "hyphae:orange_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:birch_polypore",
+        "hyphae:hoof_fungus"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:fly_agaric",
+        "hyphae:velvet_shank"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:veiled_lady",
+    "hyphae:moon_bracket"
+  ],
+  "enrich": "minecraft:podzol"
+}

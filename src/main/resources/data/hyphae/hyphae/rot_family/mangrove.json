@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:mangrove_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:jelly_crust",
+        "hyphae:salt_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:tidal_shelf",
+        "hyphae:jungle_shelf"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:brine_cap",
+        "hyphae:ink_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:pearl_oyster",
+    "hyphae:jade_tooth"
+  ],
+  "enrich": "minecraft:podzol"
+}

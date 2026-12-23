@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/livestock",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:dust_crust",
+        "hyphae:silver_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:sulphur_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:field_cap",
+        "hyphae:shaggy_mane"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:golden_chanterelle",
+    "hyphae:lions_mane"
+  ],
+  "enrich": "minecraft:mycelium"
+}

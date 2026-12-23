@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/piglin",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:gilded_crust",
+        "hyphae:ember_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:tusk_bracket",
+        "hyphae:crimson_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:gilded_cap",
+        "hyphae:crimson_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:golden_chanterelle",
+    "hyphae:ember_morel"
+  ],
+  "enrich": "minecraft:mycelium"
+}

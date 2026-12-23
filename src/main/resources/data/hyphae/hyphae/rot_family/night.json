@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/night",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:membrane_crust",
+        "hyphae:ink_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:dusk_fan",
+        "hyphae:pale_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:dusk_cap",
+        "hyphae:ink_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:starlight_cap",
+    "hyphae:bitter_oyster"
+  ],
+  "enrich": "minecraft:mycelium"
+}

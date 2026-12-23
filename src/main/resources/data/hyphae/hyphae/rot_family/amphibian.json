@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/amphibian",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:marsh_cup",
+        "hyphae:moss_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:marsh_bracket",
+        "hyphae:jungle_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:bog_bell",
+        "hyphae:deathcap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:fairy_bonnet",
+    "hyphae:jade_tooth"
+  ],
+  "enrich": "minecraft:mycelium"
+}

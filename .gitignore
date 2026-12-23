@@ -1,0 +1,9 @@
+/build/
+/.gradle/
+/run/
+/libs/**/*.jar
+*.log
+/DECISIONS.md
+/tools/rwshot/classes/
+/tools/rwshot/*.jar
+/tools/rwshot/shots.txt

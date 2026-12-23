@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:jungle_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:moss_crust",
+        "hyphae:jelly_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:jungle_shelf",
+        "hyphae:lacquer_bracket"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:parasol",
+        "hyphae:deathcap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:jade_tooth",
+    "hyphae:veiled_lady"
+  ],
+  "enrich": "minecraft:podzol"
+}

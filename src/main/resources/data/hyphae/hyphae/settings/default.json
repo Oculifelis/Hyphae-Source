@@ -1,0 +1,58 @@
+{
+  "range": 12,
+  "max_links": 8,
+  "max_nodes": 64,
+  "share_rate": 0.1,
+  "start_vigour": 30,
+  "max_vigour": 100,
+  "mother_floor": 40,
+  "fall_drop": 20,
+  "budget": 64,
+  "lay_budget": 16,
+  "vigour_from": {
+    "per_link": 5,
+    "age": 30,
+    "age_days": 14,
+    "spore": 25,
+    "bone_meal": 5,
+    "feed_loss": 5,
+    "drift": 0.05
+  },
+  "threads": [
+    {
+      "min_trees": 2,
+      "block": "hyphae:thread_wisp"
+    },
+    {
+      "min_trees": 3,
+      "block": "hyphae:thread_thin"
+    },
+    {
+      "min_trees": 5,
+      "block": "hyphae:thread_thick"
+    },
+    {
+      "min_trees": 9,
+      "block": "hyphae:thread_raised"
+    },
+    {
+      "min_trees": 12,
+      "block": "hyphae:thread_raised",
+      "ground": "hyphae:webbed_soil",
+      "width": 0
+    },
+    {
+      "min_trees": 16,
+      "block": "hyphae:thread_raised",
+      "ground": "hyphae:webbed_soil",
+      "width": 1
+    },
+    {
+      "min_trees": 24,
+      "block": "hyphae:thread_raised",
+      "ground": "hyphae:webbed_soil_dense",
+      "width": 1,
+      "blobs": true
+    }
+  ]
+}

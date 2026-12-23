@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "hyphae:thread_thin",
+    "hyphae:thread_thick",
+    "hyphae:thread_raised"
+  ]
+}

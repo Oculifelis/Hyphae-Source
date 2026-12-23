@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:warped_stems",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:verdigris_crust",
+        "hyphae:cobalt_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:warped_shelf",
+        "hyphae:ash_shelf"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:warped_cap",
+        "hyphae:ghost_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:starlight_cap",
+    "hyphae:ghost_fungus"
+  ],
+  "enrich": "minecraft:podzol"
+}

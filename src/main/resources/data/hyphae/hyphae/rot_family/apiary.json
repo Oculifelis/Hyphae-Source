@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/apiary",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:wax_cup",
+        "hyphae:orange_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:honeycomb_bracket",
+        "hyphae:sulphur_shelf"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:honey_fungus",
+        "hyphae:honey_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:comb_tooth",
+    "hyphae:golden_chanterelle"
+  ],
+  "enrich": "minecraft:mycelium"
+}

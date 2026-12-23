@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    "minecraft:hay_block"
+  ],
+  "stages": [
+    {
+      "ticks": 3000,
+      "fungi": [
+        "hyphae:chaff_crust",
+        "hyphae:white_rot"
+      ]
+    },
+    {
+      "ticks": 4500,
+      "fungi": [
+        "hyphae:hay_cup",
+        "hyphae:sulphur_shelf"
+      ]
+    },
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:straw_mushroom",
+        "hyphae:field_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:golden_chanterelle",
+    "hyphae:veiled_lady"
+  ],
+  "enrich": "minecraft:podzol"
+}

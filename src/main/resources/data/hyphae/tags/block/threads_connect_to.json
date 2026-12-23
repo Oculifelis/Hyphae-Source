@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#hyphae:threads",
+    "#minecraft:logs"
+  ]
+}

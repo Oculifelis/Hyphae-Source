@@ -1,0 +1,31 @@
+{
+  "blocks": "#minecraft:acacia_logs",
+  "stages": [
+    {
+      "ticks": 6000,
+      "fungi": [
+        "hyphae:orange_crust",
+        "hyphae:dust_crust"
+      ]
+    },
+    {
+      "ticks": 9000,
+      "fungi": [
+        "hyphae:cinnabar_bracket",
+        "hyphae:artist_conk"
+      ]
+    },
+    {
+      "ticks": 12000,
+      "fungi": [
+        "hyphae:spindle_shank",
+        "hyphae:field_cap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:golden_chanterelle",
+    "hyphae:copper_shelf"
+  ],
+  "enrich": "minecraft:podzol"
+}

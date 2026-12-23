@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/creeper",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:moss_crust",
+        "hyphae:dust_crust"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:ash_shelf",
+        "hyphae:hoof_fungus"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:gunpowder_puffball",
+        "hyphae:deathcap"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:jade_tooth",
+    "hyphae:copper_shelf"
+  ],
+  "enrich": "minecraft:mycelium"
+}

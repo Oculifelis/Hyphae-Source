@@ -1,0 +1,31 @@
+{
+  "entities": "#hyphae:rot/predator",
+  "stages": [
+    {
+      "ticks": 2400,
+      "fungi": [
+        "hyphae:dust_crust",
+        "hyphae:grave_mould"
+      ]
+    },
+    {
+      "ticks": 3600,
+      "fungi": [
+        "hyphae:hide_bracket",
+        "hyphae:hoof_fungus"
+      ]
+    },
+    {
+      "ticks": 4800,
+      "fungi": [
+        "hyphae:hedgehog_tooth",
+        "hyphae:deer_shield"
+      ]
+    }
+  ],
+  "rare": [
+    "hyphae:bleeding_tooth",
+    "hyphae:lions_mane"
+  ],
+  "enrich": "minecraft:mycelium"
+}
