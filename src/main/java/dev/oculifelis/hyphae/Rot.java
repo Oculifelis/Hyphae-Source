@@ -202,7 +202,8 @@ public final class Rot {
     }
 
     public static void onTick(LevelTickEvent.Post event) {
-        if (!(event.getLevel() instanceof ServerLevel level)) return;
+        // while time is frozen this event still fires with the game time standing still
+        if (!(event.getLevel() instanceof ServerLevel level) || !level.tickRateManager().runsNormally()) return;
         Rules rules = rules(level);
         if (level.getGameTime() % rules.every() != 0) return;
         pass(level, rules);

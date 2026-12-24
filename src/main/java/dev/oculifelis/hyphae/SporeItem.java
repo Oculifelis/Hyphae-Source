@@ -21,11 +21,15 @@ public class SporeItem extends Item {
         super(properties);
     }
 
-    /** The root of the Complicated Trees tree that owns pos. */
+    /** The root of the Complicated Trees tree that owns pos. Empty when Complicated Trees cannot be read. */
     public static Optional<BlockPos> rootOf(ServerLevel level, BlockPos pos) {
         long key = pos.asLong();
-        for (TreeWorld.Tree tree : TreeWorld.of(level).trees()) {
-            if (tree.root == key || tree.logs.contains(key) || tree.leaves.contains(key)) return Optional.of(BlockPos.of(tree.root));
+        try {
+            for (TreeWorld.Tree tree : TreeWorld.of(level).trees()) {
+                if (tree.root == key || tree.logs.contains(key) || tree.leaves.contains(key)) return Optional.of(BlockPos.of(tree.root));
+            }
+        } catch (LinkageError | RuntimeException e) {
+            // an unexpected Complicated Trees build: no tree is found here
         }
         return Optional.empty();
     }

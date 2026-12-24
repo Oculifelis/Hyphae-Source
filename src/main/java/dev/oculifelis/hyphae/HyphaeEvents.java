@@ -33,7 +33,8 @@ public final class HyphaeEvents {
     /** Queued thread work, a few links a tick, and a light check that every loaded tree is still standing. */
     @SubscribeEvent
     public static void onLevelTick(LevelTickEvent.Post event) {
-        if (!(event.getLevel() instanceof ServerLevel level)) return;
+        // while time is frozen this event still fires with the game time standing still
+        if (!(event.getLevel() instanceof ServerLevel level) || !level.tickRateManager().runsNormally()) return;
         Threads.tick(level);
         if (level.getGameTime() % CHECK_EVERY == 0) WebGraph.check(level);
     }
